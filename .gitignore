@@ -1,0 +1,6 @@
+# env files
+.env
+.env.local
+backend/venv/
+frontend/node_modules/
+frontend/.next/
