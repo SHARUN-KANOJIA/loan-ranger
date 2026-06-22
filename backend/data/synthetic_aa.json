@@ -1,0 +1,41 @@
+{
+  "27AABCU9603R1ZX": {
+    "gstin": "27AABCU9603R1ZX",
+    "accounts": [
+      {
+        "account_type": "Current",
+        "bank": "IDBI Bank",
+        "avg_balance": 1250000,
+        "min_balance_breaches": 0,
+        "overdraft_instances": 1
+      },
+      {
+        "account_type": "Savings",
+        "bank": "SBI",
+        "avg_balance": 450000,
+        "min_balance_breaches": 0,
+        "overdraft_instances": 0
+      }
+    ],
+    "existing_loans": [
+      {"type": "Working Capital", "outstanding": 2500000, "emi": 85000, "dpd": 0}
+    ],
+    "debt_service_ratio": 0.19,
+    "credit_utilization_pct": 42.0
+  },
+  "29AALCP5784N1ZK": {
+    "gstin": "29AALCP5784N1ZK",
+    "accounts": [
+      {
+        "account_type": "Savings",
+        "bank": "Canara Bank",
+        "avg_balance": 38000,
+        "min_balance_breaches": 3,
+        "overdraft_instances": 5
+      }
+    ],
+    "existing_loans": [],
+    "debt_service_ratio": 0.0,
+    "credit_utilization_pct": 0.0
+  }
+}

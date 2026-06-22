@@ -1,0 +1,44 @@
+{
+  "27AABCU9603R1ZX": {
+    "gstin": "27AABCU9603R1ZX",
+    "upi_id": "sharmatextiles@okaxis",
+    "months": [
+      {"month": "2024-01", "inflow": 4100000, "outflow": 3200000, "txn_count": 142},
+      {"month": "2024-02", "inflow": 3750000, "outflow": 2900000, "txn_count": 128},
+      {"month": "2024-03", "inflow": 4400000, "outflow": 3500000, "txn_count": 156},
+      {"month": "2024-04", "inflow": 4050000, "outflow": 3100000, "txn_count": 139},
+      {"month": "2024-05", "inflow": 4650000, "outflow": 3700000, "txn_count": 162},
+      {"month": "2024-06", "inflow": 3850000, "outflow": 3050000, "txn_count": 131},
+      {"month": "2024-07", "inflow": 4250000, "outflow": 3350000, "txn_count": 148},
+      {"month": "2024-08", "inflow": 4550000, "outflow": 3600000, "txn_count": 159},
+      {"month": "2024-09", "inflow": 5000000, "outflow": 3950000, "txn_count": 172},
+      {"month": "2024-10", "inflow": 4750000, "outflow": 3800000, "txn_count": 165},
+      {"month": "2024-11", "inflow": 5150000, "outflow": 4100000, "txn_count": 178},
+      {"month": "2024-12", "inflow": 5400000, "outflow": 4300000, "txn_count": 185}
+    ],
+    "avg_monthly_inflow": 4491667,
+    "avg_monthly_surplus": 891667,
+    "bounce_rate_pct": 2.1
+  },
+  "29AALCP5784N1ZK": {
+    "gstin": "29AALCP5784N1ZK",
+    "upi_id": "patelconstruct@paytm",
+    "months": [
+      {"month": "2024-01", "inflow": 260000, "outflow": 230000, "txn_count": 18},
+      {"month": "2024-02", "inflow": 180000, "outflow": 195000, "txn_count": 12},
+      {"month": "2024-03", "inflow": 290000, "outflow": 260000, "txn_count": 21},
+      {"month": "2024-04", "inflow": 275000, "outflow": 255000, "txn_count": 19},
+      {"month": "2024-05", "inflow": 150000, "outflow": 180000, "txn_count": 9},
+      {"month": "2024-06", "inflow": 300000, "outflow": 270000, "txn_count": 22},
+      {"month": "2024-07", "inflow": 285000, "outflow": 260000, "txn_count": 20},
+      {"month": "2024-08", "inflow": 270000, "outflow": 250000, "txn_count": 18},
+      {"month": "2024-09", "inflow": 295000, "outflow": 275000, "txn_count": 21},
+      {"month": "2024-10", "inflow": 310000, "outflow": 280000, "txn_count": 23},
+      {"month": "2024-11", "inflow": 325000, "outflow": 295000, "txn_count": 24},
+      {"month": "2024-12", "inflow": 340000, "outflow": 310000, "txn_count": 25}
+    ],
+    "avg_monthly_inflow": 273333,
+    "avg_monthly_surplus": 18333,
+    "bounce_rate_pct": 12.4
+  }
+}

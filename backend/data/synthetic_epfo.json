@@ -1,0 +1,44 @@
+{
+  "27AABCU9603R1ZX": {
+    "gstin": "27AABCU9603R1ZX",
+    "establishment_id": "MH/12345/ABC",
+    "employee_count": 47,
+    "contributions": [
+      {"month": "2024-01", "status": "paid", "amount": 188000, "employees_covered": 47},
+      {"month": "2024-02", "status": "paid", "amount": 188000, "employees_covered": 47},
+      {"month": "2024-03", "status": "paid", "amount": 194000, "employees_covered": 48},
+      {"month": "2024-04", "status": "paid", "amount": 194000, "employees_covered": 48},
+      {"month": "2024-05", "status": "paid", "amount": 198000, "employees_covered": 49},
+      {"month": "2024-06", "status": "late", "amount": 198000, "employees_covered": 49},
+      {"month": "2024-07", "status": "paid", "amount": 202000, "employees_covered": 50},
+      {"month": "2024-08", "status": "paid", "amount": 202000, "employees_covered": 50},
+      {"month": "2024-09", "status": "paid", "amount": 206000, "employees_covered": 51},
+      {"month": "2024-10", "status": "paid", "amount": 206000, "employees_covered": 51},
+      {"month": "2024-11", "status": "paid", "amount": 210000, "employees_covered": 52},
+      {"month": "2024-12", "status": "paid", "amount": 210000, "employees_covered": 52}
+    ],
+    "contribution_consistency_pct": 91.7,
+    "employee_growth_pct": 10.6
+  },
+  "29AALCP5784N1ZK": {
+    "gstin": "29AALCP5784N1ZK",
+    "establishment_id": "KA/67890/XYZ",
+    "employee_count": 4,
+    "contributions": [
+      {"month": "2024-01", "status": "paid", "amount": 8000, "employees_covered": 4},
+      {"month": "2024-02", "status": "missed", "amount": 0, "employees_covered": 0},
+      {"month": "2024-03", "status": "paid", "amount": 8000, "employees_covered": 4},
+      {"month": "2024-04", "status": "paid", "amount": 8000, "employees_covered": 4},
+      {"month": "2024-05", "status": "missed", "amount": 0, "employees_covered": 0},
+      {"month": "2024-06", "status": "paid", "amount": 8000, "employees_covered": 4},
+      {"month": "2024-07", "status": "paid", "amount": 8000, "employees_covered": 4},
+      {"month": "2024-08", "status": "paid", "amount": 8000, "employees_covered": 4},
+      {"month": "2024-09", "status": "paid", "amount": 8000, "employees_covered": 4},
+      {"month": "2024-10", "status": "paid", "amount": 8000, "employees_covered": 4},
+      {"month": "2024-11", "status": "paid", "amount": 8000, "employees_covered": 4},
+      {"month": "2024-12", "status": "paid", "amount": 8000, "employees_covered": 4}
+    ],
+    "contribution_consistency_pct": 83.3,
+    "employee_growth_pct": 0.0
+  }
+}

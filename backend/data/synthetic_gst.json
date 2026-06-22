@@ -1,0 +1,46 @@
+{
+  "27AABCU9603R1ZX": {
+    "gstin": "27AABCU9603R1ZX",
+    "business_name": "Sharma Textiles Pvt Ltd",
+    "msme_type": "Small",
+    "registration_date": "2019-04-01",
+    "filings": [
+      {"period": "2024-01", "status": "filed", "turnover": 4200000, "tax_paid": 756000},
+      {"period": "2024-02", "status": "filed", "turnover": 3800000, "tax_paid": 684000},
+      {"period": "2024-03", "status": "filed", "turnover": 4500000, "tax_paid": 810000},
+      {"period": "2024-04", "status": "filed", "turnover": 4100000, "tax_paid": 738000},
+      {"period": "2024-05", "status": "filed", "turnover": 4700000, "tax_paid": 846000},
+      {"period": "2024-06", "status": "late", "turnover": 3900000, "tax_paid": 702000},
+      {"period": "2024-07", "status": "filed", "turnover": 4300000, "tax_paid": 774000},
+      {"period": "2024-08", "status": "filed", "turnover": 4600000, "tax_paid": 828000},
+      {"period": "2024-09", "status": "filed", "turnover": 5100000, "tax_paid": 918000},
+      {"period": "2024-10", "status": "filed", "turnover": 4800000, "tax_paid": 864000},
+      {"period": "2024-11", "status": "filed", "turnover": 5200000, "tax_paid": 936000},
+      {"period": "2024-12", "status": "filed", "turnover": 5500000, "tax_paid": 990000}
+    ],
+    "total_annual_turnover": 54700000,
+    "filing_consistency_pct": 91.7
+  },
+  "29AALCP5784N1ZK": {
+    "gstin": "29AALCP5784N1ZK",
+    "business_name": "Patel Construction Micro",
+    "msme_type": "Micro",
+    "registration_date": "2021-07-15",
+    "filings": [
+      {"period": "2024-01", "status": "filed", "turnover": 280000, "tax_paid": 50400},
+      {"period": "2024-02", "status": "missed", "turnover": 0, "tax_paid": 0},
+      {"period": "2024-03", "status": "filed", "turnover": 310000, "tax_paid": 55800},
+      {"period": "2024-04", "status": "filed", "turnover": 295000, "tax_paid": 53100},
+      {"period": "2024-05", "status": "missed", "turnover": 0, "tax_paid": 0},
+      {"period": "2024-06", "status": "filed", "turnover": 320000, "tax_paid": 57600},
+      {"period": "2024-07", "status": "filed", "turnover": 305000, "tax_paid": 54900},
+      {"period": "2024-08", "status": "filed", "turnover": 290000, "tax_paid": 52200},
+      {"period": "2024-09", "status": "late", "turnover": 315000, "tax_paid": 56700},
+      {"period": "2024-10", "status": "filed", "turnover": 330000, "tax_paid": 59400},
+      {"period": "2024-11", "status": "filed", "turnover": 345000, "tax_paid": 62100},
+      {"period": "2024-12", "status": "filed", "turnover": 360000, "tax_paid": 64800}
+    ],
+    "total_annual_turnover": 3150000,
+    "filing_consistency_pct": 75.0
+  }
+}
