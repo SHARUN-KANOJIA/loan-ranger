@@ -26,6 +26,16 @@ class AssessmentRequest(BaseModel):
     loan_amount: Optional[float] = None
     loan_type: Optional[str] = "Working Capital"
 
+class SimulateRequest(BaseModel):
+    msme_type: str = "Micro"
+    gst_consistency: float = 100.0      # 50–100
+    upi_bounce_rate: float = 2.0        # 0–20
+    avg_monthly_surplus: float = 50000  # ₹
+    avg_monthly_inflow: float = 200000  # ₹ (needed for DSCR)
+    employee_count: int = 0             # 0–100
+    years_in_business: int = 2          # 1–10
+    existing_loan_dpd: int = 0          # 0–90 days
+
 class AssessmentResponse(BaseModel):
     success: bool
     data: Optional[ScoreResult] = None

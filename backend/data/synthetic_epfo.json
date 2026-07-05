@@ -1,4 +1,12 @@
 {
+  "33AAKFR8421M1ZP": {
+    "gstin": "33AAKFR8421M1ZP",
+    "establishment_id": null,
+    "employee_count": 0,
+    "contributions": [],
+    "contribution_consistency_pct": 0,
+    "employee_growth_pct": 0.0
+  },
   "27AABCU9603R1ZX": {
     "gstin": "27AABCU9603R1ZX",
     "establishment_id": "MH/12345/ABC",
@@ -20,6 +28,27 @@
     "contribution_consistency_pct": 91.7,
     "employee_growth_pct": 10.6
   },
+  "06AACFG4823P1ZM": {
+    "gstin": "06AACFG4823P1ZM",
+    "establishment_id": "HR/23456/GPD",
+    "employee_count": 148,
+    "contributions": [
+      {"month": "2024-01", "status": "paid", "amount": 740000, "employees_covered": 148},
+      {"month": "2024-02", "status": "paid", "amount": 740000, "employees_covered": 148},
+      {"month": "2024-03", "status": "paid", "amount": 755000, "employees_covered": 151},
+      {"month": "2024-04", "status": "paid", "amount": 755000, "employees_covered": 151},
+      {"month": "2024-05", "status": "paid", "amount": 770000, "employees_covered": 154},
+      {"month": "2024-06", "status": "paid", "amount": 770000, "employees_covered": 154},
+      {"month": "2024-07", "status": "paid", "amount": 785000, "employees_covered": 157},
+      {"month": "2024-08", "status": "paid", "amount": 785000, "employees_covered": 157},
+      {"month": "2024-09", "status": "paid", "amount": 800000, "employees_covered": 160},
+      {"month": "2024-10", "status": "paid", "amount": 800000, "employees_covered": 160},
+      {"month": "2024-11", "status": "paid", "amount": 815000, "employees_covered": 163},
+      {"month": "2024-12", "status": "paid", "amount": 815000, "employees_covered": 163}
+    ],
+    "contribution_consistency_pct": 100.0,
+    "employee_growth_pct": 10.1
+  },
   "29AALCP5784N1ZK": {
     "gstin": "29AALCP5784N1ZK",
     "establishment_id": "KA/67890/XYZ",
@@ -39,6 +68,14 @@
       {"month": "2024-12", "status": "paid", "amount": 8000, "employees_covered": 4}
     ],
     "contribution_consistency_pct": 83.3,
+    "employee_growth_pct": 0.0
+  },
+  "24AABPM3421K1ZR": {
+    "gstin": "24AABPM3421K1ZR",
+    "establishment_id": null,
+    "employee_count": 0,
+    "contributions": [],
+    "contribution_consistency_pct": 0,
     "employee_growth_pct": 0.0
   }
 }

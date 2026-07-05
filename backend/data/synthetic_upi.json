@@ -1,4 +1,25 @@
 {
+  "33AAKFR8421M1ZP": {
+    "gstin": "33AAKFR8421M1ZP",
+    "upi_id": "riyadigital@okicici",
+    "months": [
+      {"month": "2024-01", "inflow": 285000, "outflow": 88000, "txn_count": 58},
+      {"month": "2024-02", "inflow": 295000, "outflow": 90000, "txn_count": 62},
+      {"month": "2024-03", "inflow": 312000, "outflow": 94000, "txn_count": 71},
+      {"month": "2024-04", "inflow": 302000, "outflow": 92000, "txn_count": 65},
+      {"month": "2024-05", "inflow": 328000, "outflow": 98000, "txn_count": 74},
+      {"month": "2024-06", "inflow": 318000, "outflow": 96000, "txn_count": 69},
+      {"month": "2024-07", "inflow": 340000, "outflow": 102000, "txn_count": 78},
+      {"month": "2024-08", "inflow": 352000, "outflow": 105000, "txn_count": 81},
+      {"month": "2024-09", "inflow": 368000, "outflow": 110000, "txn_count": 88},
+      {"month": "2024-10", "inflow": 380000, "outflow": 114000, "txn_count": 92},
+      {"month": "2024-11", "inflow": 395000, "outflow": 118000, "txn_count": 97},
+      {"month": "2024-12", "inflow": 412000, "outflow": 124000, "txn_count": 103}
+    ],
+    "avg_monthly_inflow": 340583,
+    "avg_monthly_surplus": 207583,
+    "bounce_rate_pct": 1.8
+  },
   "27AABCU9603R1ZX": {
     "gstin": "27AABCU9603R1ZX",
     "upi_id": "sharmatextiles@okaxis",
@@ -20,6 +41,27 @@
     "avg_monthly_surplus": 891667,
     "bounce_rate_pct": 2.1
   },
+  "06AACFG4823P1ZM": {
+    "gstin": "06AACFG4823P1ZM",
+    "upi_id": "guptapharma@okhdfc",
+    "months": [
+      {"month": "2024-01", "inflow": 18200000, "outflow": 11500000, "txn_count": 310},
+      {"month": "2024-02", "inflow": 17600000, "outflow": 11000000, "txn_count": 295},
+      {"month": "2024-03", "inflow": 19000000, "outflow": 12000000, "txn_count": 325},
+      {"month": "2024-04", "inflow": 18700000, "outflow": 11800000, "txn_count": 318},
+      {"month": "2024-05", "inflow": 19900000, "outflow": 12500000, "txn_count": 340},
+      {"month": "2024-06", "inflow": 19300000, "outflow": 12100000, "txn_count": 330},
+      {"month": "2024-07", "inflow": 20800000, "outflow": 13000000, "txn_count": 355},
+      {"month": "2024-08", "inflow": 21200000, "outflow": 13300000, "txn_count": 362},
+      {"month": "2024-09", "inflow": 22500000, "outflow": 14000000, "txn_count": 380},
+      {"month": "2024-10", "inflow": 22900000, "outflow": 14200000, "txn_count": 388},
+      {"month": "2024-11", "inflow": 23800000, "outflow": 14800000, "txn_count": 402},
+      {"month": "2024-12", "inflow": 25200000, "outflow": 15600000, "txn_count": 425}
+    ],
+    "avg_monthly_inflow": 20758333,
+    "avg_monthly_surplus": 7925000,
+    "bounce_rate_pct": 0.8
+  },
   "29AALCP5784N1ZK": {
     "gstin": "29AALCP5784N1ZK",
     "upi_id": "patelconstruct@paytm",
@@ -40,5 +82,26 @@
     "avg_monthly_inflow": 273333,
     "avg_monthly_surplus": 18333,
     "bounce_rate_pct": 12.4
+  },
+  "24AABPM3421K1ZR": {
+    "gstin": "24AABPM3421K1ZR",
+    "upi_id": "meerahandicraft@okicici",
+    "months": [
+      {"month": "2024-01", "inflow": 298000,  "outflow": 102000, "txn_count": 22},
+      {"month": "2024-02", "inflow": 282000,  "outflow": 96000,  "txn_count": 19},
+      {"month": "2024-03", "inflow": 308000,  "outflow": 104000, "txn_count": 28},
+      {"month": "2024-04", "inflow": 322000,  "outflow": 108000, "txn_count": 31},
+      {"month": "2024-05", "inflow": 348000,  "outflow": 116000, "txn_count": 38},
+      {"month": "2024-06", "inflow": 362000,  "outflow": 120000, "txn_count": 42},
+      {"month": "2024-07", "inflow": 375000,  "outflow": 124000, "txn_count": 45},
+      {"month": "2024-08", "inflow": 392000,  "outflow": 130000, "txn_count": 49},
+      {"month": "2024-09", "inflow": 418000,  "outflow": 138000, "txn_count": 55},
+      {"month": "2024-10", "inflow": 482000,  "outflow": 158000, "txn_count": 78},
+      {"month": "2024-11", "inflow": 535000,  "outflow": 174000, "txn_count": 95},
+      {"month": "2024-12", "inflow": 568000,  "outflow": 184000, "txn_count": 104}
+    ],
+    "avg_monthly_inflow": 390833,
+    "avg_monthly_surplus": 259000,
+    "bounce_rate_pct": 3.8
   }
 }

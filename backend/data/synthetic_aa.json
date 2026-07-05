@@ -1,4 +1,19 @@
 {
+  "33AAKFR8421M1ZP": {
+    "gstin": "33AAKFR8421M1ZP",
+    "accounts": [
+      {
+        "account_type": "Current",
+        "bank": "IDBI Bank",
+        "avg_balance": 185000,
+        "min_balance_breaches": 0,
+        "overdraft_instances": 0
+      }
+    ],
+    "existing_loans": [],
+    "debt_service_ratio": 0.0,
+    "credit_utilization_pct": 0.0
+  },
   "27AABCU9603R1ZX": {
     "gstin": "27AABCU9603R1ZX",
     "accounts": [
@@ -23,6 +38,31 @@
     "debt_service_ratio": 0.19,
     "credit_utilization_pct": 42.0
   },
+  "06AACFG4823P1ZM": {
+    "gstin": "06AACFG4823P1ZM",
+    "accounts": [
+      {
+        "account_type": "Current",
+        "bank": "HDFC Bank",
+        "avg_balance": 8500000,
+        "min_balance_breaches": 0,
+        "overdraft_instances": 0
+      },
+      {
+        "account_type": "Current",
+        "bank": "IDBI Bank",
+        "avg_balance": 3200000,
+        "min_balance_breaches": 0,
+        "overdraft_instances": 0
+      }
+    ],
+    "existing_loans": [
+      {"type": "Term Loan", "outstanding": 12000000, "emi": 280000, "dpd": 0},
+      {"type": "Working Capital", "outstanding": 8000000, "emi": 185000, "dpd": 0}
+    ],
+    "debt_service_ratio": 0.28,
+    "credit_utilization_pct": 38.0
+  },
   "29AALCP5784N1ZK": {
     "gstin": "29AALCP5784N1ZK",
     "accounts": [
@@ -37,5 +77,22 @@
     "existing_loans": [],
     "debt_service_ratio": 0.0,
     "credit_utilization_pct": 0.0
+  },
+  "24AABPM3421K1ZR": {
+    "gstin": "24AABPM3421K1ZR",
+    "accounts": [
+      {
+        "account_type": "Savings",
+        "bank": "Bank of Baroda",
+        "avg_balance": 65000,
+        "min_balance_breaches": 1,
+        "overdraft_instances": 0
+      }
+    ],
+    "existing_loans": [
+      {"type": "Mudra Loan", "outstanding": 280000, "emi": 9500, "dpd": 0}
+    ],
+    "debt_service_ratio": 0.18,
+    "credit_utilization_pct": 28.0
   }
 }

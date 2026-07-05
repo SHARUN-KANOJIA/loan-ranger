@@ -1,4 +1,26 @@
 {
+  "33AAKFR8421M1ZP": {
+    "gstin": "33AAKFR8421M1ZP",
+    "business_name": "Riya Digital Services",
+    "msme_type": "Micro",
+    "registration_date": "2024-01-15",
+    "filings": [
+      {"period": "2024-01", "status": "filed", "turnover": 185000, "tax_paid": 33300},
+      {"period": "2024-02", "status": "filed", "turnover": 192000, "tax_paid": 34560},
+      {"period": "2024-03", "status": "filed", "turnover": 210000, "tax_paid": 37800},
+      {"period": "2024-04", "status": "filed", "turnover": 198000, "tax_paid": 35640},
+      {"period": "2024-05", "status": "filed", "turnover": 225000, "tax_paid": 40500},
+      {"period": "2024-06", "status": "filed", "turnover": 218000, "tax_paid": 39240},
+      {"period": "2024-07", "status": "filed", "turnover": 235000, "tax_paid": 42300},
+      {"period": "2024-08", "status": "filed", "turnover": 242000, "tax_paid": 43560},
+      {"period": "2024-09", "status": "filed", "turnover": 258000, "tax_paid": 46440},
+      {"period": "2024-10", "status": "filed", "turnover": 265000, "tax_paid": 47700},
+      {"period": "2024-11", "status": "filed", "turnover": 278000, "tax_paid": 50040},
+      {"period": "2024-12", "status": "filed", "turnover": 292000, "tax_paid": 52560}
+    ],
+    "total_annual_turnover": 2798000,
+    "filing_consistency_pct": 100.0
+  },
   "27AABCU9603R1ZX": {
     "gstin": "27AABCU9603R1ZX",
     "business_name": "Sharma Textiles Pvt Ltd",
@@ -21,6 +43,28 @@
     "total_annual_turnover": 54700000,
     "filing_consistency_pct": 91.7
   },
+  "06AACFG4823P1ZM": {
+    "gstin": "06AACFG4823P1ZM",
+    "business_name": "Gupta Pharma Distributors Pvt Ltd",
+    "msme_type": "Medium",
+    "registration_date": "2017-03-12",
+    "filings": [
+      {"period": "2024-01", "status": "filed", "turnover": 18500000, "tax_paid": 3330000},
+      {"period": "2024-02", "status": "filed", "turnover": 17800000, "tax_paid": 3204000},
+      {"period": "2024-03", "status": "filed", "turnover": 19200000, "tax_paid": 3456000},
+      {"period": "2024-04", "status": "filed", "turnover": 18900000, "tax_paid": 3402000},
+      {"period": "2024-05", "status": "filed", "turnover": 20100000, "tax_paid": 3618000},
+      {"period": "2024-06", "status": "filed", "turnover": 19500000, "tax_paid": 3510000},
+      {"period": "2024-07", "status": "filed", "turnover": 21000000, "tax_paid": 3780000},
+      {"period": "2024-08", "status": "filed", "turnover": 21500000, "tax_paid": 3870000},
+      {"period": "2024-09", "status": "filed", "turnover": 22800000, "tax_paid": 4104000},
+      {"period": "2024-10", "status": "filed", "turnover": 23200000, "tax_paid": 4176000},
+      {"period": "2024-11", "status": "filed", "turnover": 24100000, "tax_paid": 4338000},
+      {"period": "2024-12", "status": "filed", "turnover": 25500000, "tax_paid": 4590000}
+    ],
+    "total_annual_turnover": 252100000,
+    "filing_consistency_pct": 100.0
+  },
   "29AALCP5784N1ZK": {
     "gstin": "29AALCP5784N1ZK",
     "business_name": "Patel Construction Micro",
@@ -42,5 +86,27 @@
     ],
     "total_annual_turnover": 3150000,
     "filing_consistency_pct": 75.0
+  },
+  "24AABPM3421K1ZR": {
+    "gstin": "24AABPM3421K1ZR",
+    "business_name": "Meera Handicrafts & Exports",
+    "msme_type": "Micro",
+    "registration_date": "2022-06-10",
+    "filings": [
+      {"period": "2024-01", "status": "filed", "turnover": 268000, "tax_paid": 48240},
+      {"period": "2024-02", "status": "filed", "turnover": 255000, "tax_paid": 45900},
+      {"period": "2024-03", "status": "late",  "turnover": 272000, "tax_paid": 48960},
+      {"period": "2024-04", "status": "filed", "turnover": 285000, "tax_paid": 51300},
+      {"period": "2024-05", "status": "filed", "turnover": 305000, "tax_paid": 54900},
+      {"period": "2024-06", "status": "filed", "turnover": 318000, "tax_paid": 57240},
+      {"period": "2024-07", "status": "filed", "turnover": 330000, "tax_paid": 59400},
+      {"period": "2024-08", "status": "filed", "turnover": 348000, "tax_paid": 62640},
+      {"period": "2024-09", "status": "filed", "turnover": 372000, "tax_paid": 66960},
+      {"period": "2024-10", "status": "filed", "turnover": 428000, "tax_paid": 77040},
+      {"period": "2024-11", "status": "filed", "turnover": 475000, "tax_paid": 85500},
+      {"period": "2024-12", "status": "filed", "turnover": 510000, "tax_paid": 91800}
+    ],
+    "total_annual_turnover": 4166000,
+    "filing_consistency_pct": 91.7
   }
 }
