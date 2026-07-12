@@ -1,5 +1,4 @@
 "use client";
-import { useState } from "react";
 import { ScoreResult } from "@/lib/api";
 import ScoreGauge from "./ScoreGauge";
 import ScoreDimension from "./ScoreDimension";
@@ -30,14 +29,6 @@ const DIM_ABBREV: Record<string, string> = {
 
 export default function HealthCard({ result, pan }: Props) {
   const el = result.loan_eligibility;
-  const [dispatched, setDispatched] = useState(false);
-  const [dispatching, setDispatching] = useState(false);
-
-  function handleDispatch() {
-    setDispatching(true);
-    setTimeout(() => { setDispatching(false); setDispatched(true); }, 1800);
-  }
-
   const radarData = result.dimensions.map((d) => ({
     subject: DIM_ABBREV[d.name] ?? d.name,
     score: d.score,
@@ -95,7 +86,7 @@ export default function HealthCard({ result, pan }: Props) {
           </div>
 
           <div className="flex-1 w-full bg-slate-900/60 rounded-xl p-4 space-y-2">
-            <p className="text-xs text-gray-400 font-semibold uppercase tracking-widest">IDBI ILSS Eligibility</p>
+            <p className="text-xs text-gray-400 font-semibold uppercase tracking-widest">IDBI MSME Finance Eligibility</p>
 
             {/* Verdict stamp */}
             <div className={`flex items-center gap-2 rounded-lg px-3 py-2 ${
@@ -256,77 +247,6 @@ export default function HealthCard({ result, pan }: Props) {
       </div>
 
 
-      {/* OCEN Offer Dispatch — shown only on approved/conditional */}
-      {result.overall_label !== "Very High Risk" && (
-        <div className="bg-gradient-to-br from-indigo-950/60 to-slate-900/60 rounded-2xl border border-indigo-800/50 p-5">
-          <div className="flex items-start justify-between mb-3">
-            <div>
-              <p className="text-xs text-indigo-300 font-bold uppercase tracking-widest">OCEN 4.0 · Loan Offer Dispatch</p>
-              <p className="text-white font-extrabold text-lg mt-1">
-                {result.overall_label === "High Risk" ? "Inclusion Band Offer Ready" : el.eligible ? "Loan Offer Ready" : "Offer Pending Conditions"}
-              </p>
-              <p className="text-gray-400 text-xs mt-0.5">
-                {result.overall_label === "High Risk" ? "₹10L Micro OD" : `${fmtAmount(el.max_amount ?? 0)} ${el.facility_type ?? ""}`} · {result.overall_label === "High Risk" ? "RLLR+3.00%" : (el.rllr_band ?? "")}
-              </p>
-            </div>
-            <span className={`shrink-0 px-2.5 py-1 rounded-full text-xs font-bold border ${
-              dispatched ? "bg-green-900/50 text-green-300 border-green-700/50" :
-              result.overall_label === "High Risk" ? "bg-orange-900/50 text-orange-300 border-orange-700/50" :
-              result.risk_level === "LOW" ? "bg-green-900/50 text-green-300 border-green-700/50" :
-              "bg-yellow-900/50 text-yellow-300 border-yellow-700/50"
-            }`}>
-              {dispatched ? "Dispatched ✓" : result.overall_label === "High Risk" ? "Inclusion Band" : result.risk_level === "LOW" ? "Approved" : "Conditional"}
-            </span>
-          </div>
-
-          {!dispatched ? (
-            <div className="space-y-3">
-              <p className="text-gray-400 text-xs leading-relaxed">
-                Loan offer is structured and ready. Click below to dispatch to the borrower's registered mobile via the OCEN network — borrower reviews terms and accepts digitally. No branch visit or physical documentation required.
-              </p>
-              <button
-                onClick={handleDispatch}
-                disabled={dispatching}
-                className="w-full py-2.5 rounded-xl bg-indigo-700 hover:bg-indigo-600 disabled:bg-indigo-900 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2"
-              >
-                {dispatching ? (
-                  <>
-                    <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
-                    Dispatching via OCEN...
-                  </>
-                ) : (
-                  "Send Offer to Borrower via OCEN →"
-                )}
-              </button>
-            </div>
-          ) : (
-            <div className="space-y-3">
-              <div className="bg-green-950/40 border border-green-700/40 rounded-xl p-3 space-y-1.5">
-                <p className="text-green-300 text-xs font-semibold">Offer successfully dispatched via OCEN network</p>
-                <div className="flex justify-between text-xs">
-                  <span className="text-gray-500">Sent to</span>
-                  <span className="text-gray-300 font-mono">+91 ••••••7842</span>
-                </div>
-                <div className="flex justify-between text-xs">
-                  <span className="text-gray-500">Offer ref</span>
-                  <span className="text-gray-300 font-mono">OCEN-{result.gstin.slice(-6).toUpperCase()}</span>
-                </div>
-                <div className="flex justify-between text-xs">
-                  <span className="text-gray-500">Valid until</span>
-                  <span className="text-gray-300">30 days from today</span>
-                </div>
-              </div>
-              <p className="text-gray-500 text-xs">Borrower will receive an SMS + app notification. On acceptance, funds are credited to their AA-linked account. No branch visit required.</p>
-            </div>
-          )}
-
-          <div className="border-t border-indigo-800/40 pt-3 mt-3 flex flex-wrap gap-1.5">
-            {["OCEN 4.0", "ULI v1.2", "AA Framework", "No Branch Visit", "No Physical Docs"].map((tag) => (
-              <span key={tag} className="px-2 py-0.5 bg-indigo-900/40 text-indigo-400 text-xs rounded-full border border-indigo-800/50">{tag}</span>
-            ))}
-          </div>
-        </div>
-      )}
 
       {/* AI Narrative */}
       {result.ai_narrative && (
