@@ -9,6 +9,12 @@ import ScoreSimulator from "@/components/ScoreSimulator";
 
 type Decision = "approve" | "conditional" | "inclusion" | "reject" | null;
 
+function fmtAmount(rupees: number): string {
+  if (rupees >= 10000000) return `₹${(rupees / 10000000).toFixed(1)}Cr`;
+  if (rupees >= 100000) return `₹${Math.round(rupees / 100000)}L`;
+  return `₹${rupees.toLocaleString("en-IN")}`;
+}
+
 export default function CmFilePage() {
   const { pan } = useParams<{ pan: string }>();
   const router = useRouter();
@@ -20,6 +26,13 @@ export default function CmFilePage() {
   const [decision, setDecision] = useState<Decision>(null);
   const [reason, setReason] = useState("");
   const [submitted, setSubmitted] = useState(false);
+  const [dispatched, setDispatched] = useState(false);
+  const [dispatching, setDispatching] = useState(false);
+
+  function handleDispatch() {
+    setDispatching(true);
+    setTimeout(() => { setDispatching(false); setDispatched(true); }, 1800);
+  }
 
   const profile = getStaticProfile(identifier);
   const resolvedGstin = identifier.length === 15 ? identifier : (profile?.gstin ?? identifier);
@@ -117,12 +130,87 @@ export default function CmFilePage() {
               <p className="text-xs text-gray-400 uppercase tracking-widest font-semibold">Final Decision</p>
 
               {submitted ? (
-                <div className="bg-green-950/50 border border-green-700/50 rounded-xl px-5 py-4">
-                  <p className="text-green-300 font-semibold text-sm">
-                    {decisionConfig[decision!]?.icon} Decision recorded: {decisionConfig[decision!]?.label}
-                  </p>
-                  {reason && <p className="text-green-200/70 text-xs mt-1">{reason}</p>}
-                  <p className="text-gray-500 text-xs mt-2">In production, this would trigger the loan origination system.</p>
+                <div className="space-y-4">
+                  <div className="bg-green-950/50 border border-green-700/50 rounded-xl px-5 py-4">
+                    <p className="text-green-300 font-semibold text-sm">
+                      {decisionConfig[decision!]?.icon} Decision recorded: {decisionConfig[decision!]?.label}
+                    </p>
+                    {reason && <p className="text-green-200/70 text-xs mt-1">{reason}</p>}
+                  </div>
+
+                  {/* OCEN Dispatch — only for approve/conditional/inclusion */}
+                  {decision !== "reject" && result && (
+                    <div className="bg-gradient-to-br from-indigo-950/60 to-slate-900/60 rounded-2xl border border-indigo-800/50 p-5">
+                      <div className="flex items-start justify-between mb-3">
+                        <div>
+                          <p className="text-xs text-indigo-300 font-bold uppercase tracking-widest">OCEN 4.0 · Loan Offer Dispatch</p>
+                          <p className="text-white font-extrabold text-lg mt-1">
+                            {decision === "inclusion" ? "Inclusion Band Offer Ready" : "Loan Offer Ready"}
+                          </p>
+                          <p className="text-gray-400 text-xs mt-0.5">
+                            {decision === "inclusion"
+                              ? "₹10L Micro OD · RLLR+3.00%"
+                              : `${fmtAmount(result.loan_eligibility.max_amount ?? 0)} ${result.loan_eligibility.facility_type ?? ""} · ${result.loan_eligibility.rllr_band ?? ""}`}
+                          </p>
+                        </div>
+                        <span className={`shrink-0 px-2.5 py-1 rounded-full text-xs font-bold border ${
+                          dispatched ? "bg-green-900/50 text-green-300 border-green-700/50" :
+                          decision === "inclusion" ? "bg-orange-900/50 text-orange-300 border-orange-700/50" :
+                          decision === "approve" ? "bg-green-900/50 text-green-300 border-green-700/50" :
+                          "bg-yellow-900/50 text-yellow-300 border-yellow-700/50"
+                        }`}>
+                          {dispatched ? "Dispatched ✓" : decision === "inclusion" ? "Inclusion Band" : decision === "approve" ? "Approved" : "Conditional"}
+                        </span>
+                      </div>
+
+                      {!dispatched ? (
+                        <div className="space-y-3">
+                          <p className="text-gray-400 text-xs leading-relaxed">
+                            CM decision recorded. Click below to dispatch the loan offer to the borrower via OCEN network — borrower reviews and accepts digitally. No branch visit required.
+                          </p>
+                          <button
+                            onClick={handleDispatch}
+                            disabled={dispatching}
+                            className="w-full py-2.5 rounded-xl bg-indigo-700 hover:bg-indigo-600 disabled:bg-indigo-900 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2"
+                          >
+                            {dispatching ? (
+                              <>
+                                <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
+                                Dispatching via OCEN...
+                              </>
+                            ) : (
+                              "Send Offer to Borrower via OCEN →"
+                            )}
+                          </button>
+                        </div>
+                      ) : (
+                        <div className="space-y-3">
+                          <div className="bg-green-950/40 border border-green-700/40 rounded-xl p-3 space-y-1.5">
+                            <p className="text-green-300 text-xs font-semibold">Offer successfully dispatched via OCEN network</p>
+                            <div className="flex justify-between text-xs">
+                              <span className="text-gray-500">Sent to</span>
+                              <span className="text-gray-300 font-mono">+91 ••••••7842</span>
+                            </div>
+                            <div className="flex justify-between text-xs">
+                              <span className="text-gray-500">Offer ref</span>
+                              <span className="text-gray-300 font-mono">OCEN-{result.gstin.slice(-6).toUpperCase()}</span>
+                            </div>
+                            <div className="flex justify-between text-xs">
+                              <span className="text-gray-500">Valid until</span>
+                              <span className="text-gray-300">30 days from today</span>
+                            </div>
+                          </div>
+                          <p className="text-gray-500 text-xs">Borrower will receive SMS + app notification. On acceptance, funds credited to AA-linked account.</p>
+                        </div>
+                      )}
+
+                      <div className="border-t border-indigo-800/40 pt-3 mt-3 flex flex-wrap gap-1.5">
+                        {["OCEN 4.0", "ULI v1.2", "AA Framework", "No Branch Visit", "No Physical Docs"].map((tag) => (
+                          <span key={tag} className="px-2 py-0.5 bg-indigo-900/40 text-indigo-400 text-xs rounded-full border border-indigo-800/50">{tag}</span>
+                        ))}
+                      </div>
+                    </div>
+                  )}
                 </div>
               ) : (
                 <>
