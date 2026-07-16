@@ -52,7 +52,7 @@ export default function Home() {
         .then((p) => { setProfiles(p); setBackendWaking(false); })
         .catch(() => {
           retries += 1;
-          if (retries < 15) {
+          if (retries < 24) {
             setBackendWaking(true);
             setTimeout(fetchProfiles, 5000);
           } else {
