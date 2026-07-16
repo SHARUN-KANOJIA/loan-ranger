@@ -40,14 +40,28 @@ export default function Home() {
   const [step, setStep] = useState<Step>("form");
   const [fetchProfile, setFetchProfile] = useState<EnrichedProfile | null>(null);
   const [error, setError] = useState("");
+  const [backendWaking, setBackendWaking] = useState(false);
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({});
   const inputRef = useRef<HTMLInputElement>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    getProfiles()
-      .then((p) => setProfiles(p))
-      .catch(() => setError("Backend not reachable — is the server running?"));
+    let retries = 0;
+    function fetchProfiles() {
+      getProfiles()
+        .then((p) => { setProfiles(p); setBackendWaking(false); })
+        .catch(() => {
+          retries += 1;
+          if (retries < 15) {
+            setBackendWaking(true);
+            setTimeout(fetchProfiles, 5000);
+          } else {
+            setBackendWaking(false);
+            setError("Service unavailable — please try refreshing in a minute.");
+          }
+        });
+    }
+    fetchProfiles();
   }, []);
 
   // Close dropdown on outside click
@@ -99,7 +113,7 @@ export default function Home() {
       errors.loanAmount = "Minimum loan amount is ₹10L";
     }
     if (parseFloat(loanAmount) > 50000000) {
-      errors.loanAmount = "Maximum loan amount is ₹5Cr (IDBI ILSS limit)";
+      errors.loanAmount = "Maximum loan amount is ₹5Cr (IDBI MSME Finance limit)";
     }
     if (!loanType) errors.loanType = "Select loan type";
     if (!loanPurpose) errors.loanPurpose = "Select loan purpose";
@@ -265,7 +279,7 @@ export default function Home() {
               </div>
               {fieldErrors.loanAmount
                 ? <p className="text-red-500 text-xs">{fieldErrors.loanAmount}</p>
-                : <p className="text-xs text-gray-400">Min ₹10L · Max ₹5Cr (IDBI ILSS limits)</p>
+                : <p className="text-xs text-gray-400">Min ₹10L · Max ₹5Cr (IDBI MSME Finance limits)</p>
               }
             </div>
 
@@ -331,6 +345,12 @@ export default function Home() {
               {fieldErrors.branchCode && <p className="text-red-500 text-xs">{fieldErrors.branchCode}</p>}
             </div>
 
+            {backendWaking && (
+              <div className="flex items-center gap-3 bg-amber-50 border border-amber-200 rounded-lg p-3">
+                <div className="w-4 h-4 border-2 border-amber-400 border-t-amber-700 rounded-full animate-spin shrink-0" />
+                <p className="text-amber-700 text-sm">Server is waking up — may take up to a minute on free hosting. Please wait…</p>
+              </div>
+            )}
             {error && <p className="text-red-500 text-sm bg-red-50 p-3 rounded-lg border border-red-200">{error}</p>}
 
             <Button
