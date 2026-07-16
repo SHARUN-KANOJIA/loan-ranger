@@ -254,7 +254,9 @@ export default function Home() {
                 <p className="text-xs text-gray-400">
                   {selectedProfile
                     ? `PAN: ${selectedProfile.pan} — GST data will be fetched automatically`
-                    : "Type to search — GST linked automatically if registered"}
+                    : backendWaking
+                    ? <span className="text-amber-500">Waiting for server to wake up…</span>
+                    : <>Demo profiles: <span className="text-blue-500 cursor-pointer hover:underline" onClick={() => handleQueryChange("Riya")}>Riya Digital</span>, <span className="text-blue-500 cursor-pointer hover:underline" onClick={() => handleQueryChange("Sharma")}>Sharma Textiles</span>, or <span className="text-blue-500 cursor-pointer hover:underline" onClick={() => handleQueryChange("Gupta")}>Gupta Pharma</span></>}
                 </p>
               )}
             </div>
